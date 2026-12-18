@@ -1,14 +1,5 @@
 # MACHINE LEARNING AND DEEP LEARNING USING PYTHON
 
-| | |
-|---|---|
-| **Course Code** | 23EC9203 |
-| **Department** | Electronics and Communication Engineering |
-| **Week** | 2 |
-| **Cycle** | 1 – Python for Machine Learning |
-| **Experiment No.** | 2 |
-
----
 
 ## Experiment 2: Creating, Indexing, and Performing Operations on Multidimensional Arrays using NumPy for Data Analysis
 
